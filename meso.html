@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Health Data Visual Analytics · Meso Analysis</title>
+
+    <script src="./js/tool.js"></script>
+    <script src="./js/public/d3v4.js"></script>
+    <script src="./js/public/jquery-3.3.1.min.js"></script>
+    <script src="./js/public/echarts.min.js"></script>
+    <!-- <script src="./js/public/echarts-wordcloud.min.js"></script> -->
+    <script src="js/popper.min.js"></script>
+    <script src="./js/public/bootstrap.min.js"></script>
+    <script src="./js/public/bootstrap-multiselect.js"></script>
+
+    <!--  Page specific JS & CSS  -->
+
+    <script src="./js/world.js"></script>
+
+    <link rel="stylesheet" href="css/bootstrap-multiselect.css" type="text/css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css" />
+    <link rel="stylesheet" href="./css/meso.css">
+    <link href="css/common.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="body-bg" id="meso">
+    <div class="curpage">
+        <div class="topbg">
+            <div class="banner">
+                <div class="el-container">
+                    <div class="left">
+                        <div class="leftcon">
+                            <p class="p1">Health Data Visual Analytics System</p>
+                        </div>
+                    </div>
+                    <div class="center"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="menu-page fix">
+        <a href="macro.html">Macro Analysis</a>
+        <a href="meso.html" class="active">Meso Analysis</a>
+        <a href="micro.html">Micro Analysis</a>
+    </div>
+    <div class="wrapper2">
+        <div class="rank_box" id="rank_box">
+            <div id="header_box" class="header_box">
+                <div class="column_box_header">
+                    <span class="rh_name  rh_nameL">Top 100 Institutions</span>
+                    <span class="rh_name">Top 100 Authors</span>
+                </div>
+            </div>
+
+            <!-- Chart container -->
+            <div id="relation" class="relation">
+            </div>
+        </div>
+    </div>
+</body>
+
+<script src="js/relation.js"></script>
+<script src="js/meso.js"></script>
+
+</html>

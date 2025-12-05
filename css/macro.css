@@ -1,0 +1,128 @@
+.panel1 {
+    width: 100%;
+    height: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.panel1.left {
+    height: 100%;
+    width: 20%;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: stretch;
+    transform: translate(7%);
+}
+
+.dropdown-menu {
+    max-width: 310px !important;
+}
+
+.search-body {
+    display: flex;
+    justify-content: center;
+    flex-direction: column
+}
+
+.SelectedKeyWords {
+    width: 80%;
+    height: 750px;
+    overflow: auto;
+    transform: translateY(1%);
+}
+
+.panel1.middle {
+    width: 55%;
+    height: 100%;
+    transform: translate(-2%);
+}
+
+.panel1.right {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: center;
+    transform: translateY(-3%);
+}
+
+.journal{
+    width: 100%;
+    height :500px;
+    display: flex;
+}
+.pt {
+    width: 100%;
+    height: 20%;
+}
+
+.cr {
+    width: 100%;
+    height: 75%;
+}
+
+.journal-list{
+    width:30%;
+    border: 1px solid #bbbbbb;
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    cursor: pointer;
+}
+.journal-item{
+    width:100%;
+    height: auto;
+    white-space:normal;     /*文字*/
+    word-break:break-all;   /*（IE浏览器）连续的英文字符和阿拉伯数字*/
+    border: 1px solid #bbbbbb;
+    box-sizing: border-box;
+    padding: 5px;
+}
+.journal-name{
+
+}
+.journal-item.selected{
+    background-color: #6ED0DD;
+}
+.journal-papers{
+    color: #bbbbbb;
+}
+
+.paper-list{
+    width:70%;
+    border: 1px solid #bbbbbb;
+    margin-right: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+.paper-item{
+    width:100%;
+    height: auto;
+    white-space:normal;     /*文字*/
+    word-break:break-all;   /*（IE浏览器）连续的英文字符和阿拉伯数字*/
+    border: 1px solid #bbbbbb;
+    box-sizing: border-box;
+    padding: 5px;
+}
+.paper-title{
+    
+}
+.paper-name{
+    position:relative;
+}
+.paper-detail{
+    color: #bbbbbb;
+    position:relative;
+}
+
+.paper-chart{
+    left:20%;
+    display:inline-block;
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Health Data Visual Analytics · Macro Analysis</title>
+    <script src="./js/tool.js"></script>
+    <script src="./js/public/d3v4.js"></script>
+    <script src="./js/public/jquery-3.3.1.min.js"></script>
+    <script src="./js/public/echarts.min.js"></script>
+    <!-- <script src="./js/public/echarts-wordcloud.min.js"></script> -->
+    <script src="js/popper.min.js"></script>
+    <script src="./js/public/bootstrap.min.js"></script>
+    <script src="./js/public/bootstrap-multiselect.js"></script>
+
+    <!--  Page specific JS & CSS  -->
+    <script src="./js/world.js"></script>
+    <script src="./js/countryDistribution.js"></script>
+    <script src="./js/countryRank.js"></script>
+    <script src="./js/paperTrend.js"></script>
+    <script src="./js/journalList.js"></script>
+
+    <link rel="stylesheet" href="css/bootstrap-multiselect.css" type="text/css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css" />
+    <link rel="stylesheet" href="./css/macro.css">
+    <link href="css/common.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="body-bg" id="macro">
+    <div class="curpage">
+        <div class="topbg">
+            <div class="banner">
+                <div class="el-container">
+                    <div class="left">
+                        <div class="leftcon">
+                            <p class="p1">Health Data Visual Analytics System</p>
+                        </div>
+                    </div>
+                    <div class="center"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="menu-page fix">
+        <a href="macro.html" class="active">Macro Analysis</a>
+        <a href="meso.html">Meso Analysis</a>
+        <a href="micro.html">Micro Analysis</a>
+    </div>
+    <div class="wrapper1">
+        <div class="panel1">
+            <div class="panel1 left">
+                <div class="search-body" id="YearBox">
+                    <div class = "KeywordsLabel">
+                        <select id="YearInput" multiple="multiple" style="display: none"></select>
+                    </div>
+                    <div class="SelectedKeyWords" id="SelectedKeyWords"></div>
+                </div>
+            </div>
+            <div class="panel1 middle" id="countryDistribution"></div>
+            <div class="panel1 right">
+                <div class="pt" id="paperTrend"></div>
+                <b>Paper Count by Country</b>
+                <div class="cr" id="countryRank"></div>
+            </div>
+        </div>
+        <div class="journal" id="journal">
+            good 
+        </div>
+    </div>
+</body>
+
+<!-- <script src="./js/wordCloud.js"></script> -->
+<script src="./js/macro.js"></script>
+
+</html>

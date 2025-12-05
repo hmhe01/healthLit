@@ -1,0 +1,7 @@
+requests
+pandas
+pyarrow
+networkx
+pytest
+sentence-transformers
+scikit-learn
